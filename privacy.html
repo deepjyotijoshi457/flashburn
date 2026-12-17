@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Flash Burn Liquid Drops</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #323177;
+      --navy-deep: #323177;
+      --gold: #F5A623;
+      --gold-hover: #E09212;
+      --accent: #4F46E5;
+      --accent-soft: #EEF2FF;
+      --accent-border: #C7D2FE;
+      --amber-tint: #FFFBEB;
+      --bg-white: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --font-color: #000000;
+      --text-dark: #000000;
+      --text-body: #000000;
+      --text-muted: #000000;
+      --border: #E2E8F0;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 2px 8px rgba(50, 49, 119, 0.06);
+      --container-max: 1160px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--font-color);
+      background-color: var(--bg-soft);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .brand-wordmark {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      color: var(--font-color);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      color: var(--font-color);
+      text-decoration: underline;
+    }
+
+    a:hover {
+      opacity: 0.85;
+    }
+
+    .container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Utility Bar & Sticky Header */
+    .utility-bar {
+      background-color: var(--navy-deep);
+      color: #FFFFFF;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 7px 0;
+      text-align: center;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 14px;
+    }
+
+    .brand-wordmark {
+      font-size: 1.42rem;
+      font-weight: 800;
+      color: var(--font-color);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .brand-wordmark:hover {
+      text-decoration: none;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--font-color);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover {
+      opacity: 0.78;
+      text-decoration: none;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-weight: 700;
+      border-radius: var(--radius-sm);
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      text-decoration: none;
+      opacity: 1;
+    }
+
+    .btn-gold-sm {
+      background-color: var(--gold);
+      color: var(--font-color);
+      padding: 10px 18px;
+      font-size: 0.9rem;
+      box-shadow: 0 4px 12px rgba(245, 166, 35, 0.25);
+    }
+
+    .btn-gold-sm:hover {
+      background-color: var(--gold-hover);
+    }
+
+    .hamburger {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      width: 42px;
+      height: 42px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--font-color);
+      font-size: 1.25rem;
+    }
+
+    .mobile-menu {
+      display: none;
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+      padding: 16px 20px 22px;
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .mobile-menu a {
+      font-weight: 600;
+      color: var(--font-color);
+      text-decoration: none;
+      display: block;
+      padding: 3px 0;
+    }
+
+    /* Page Banner */
+    .page-banner {
+      background: linear-gradient(135deg, #E0E7FF 0%, #EEF2FF 55%, #FEF9EC 100%);
+      padding: 52px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background-color: rgba(50, 49, 119, 0.08);
+      color: var(--font-color);
+      border: 1px solid rgba(50, 49, 119, 0.24);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .page-banner h1 {
+      font-size: clamp(1.9rem, 3.5vw, 2.5rem);
+      font-weight: 800;
+      color: var(--font-color);
+      margin-bottom: 10px;
+    }
+
+    .meta-line {
+      font-size: 0.92rem;
+      color: var(--font-color);
+      font-weight: 500;
+    }
+
+    /* Main Content */
+    .legal-main {
+      padding: 56px 0 72px;
+    }
+
+    .legal-card {
+      max-width: 860px;
+      margin: 0 auto;
+      background-color: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px 36px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .notice-box {
+      background-color: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-sm);
+      padding: 16px 20px;
+      margin-bottom: 30px;
+      font-size: 0.95rem;
+      color: var(--font-color);
+    }
+
+    .legal-section {
+      margin-bottom: 30px;
+    }
+
+    .legal-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .legal-section h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--font-color);
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .legal-section p {
+      margin-bottom: 12px;
+      font-size: 0.97rem;
+      color: var(--font-color);
+    }
+
+    .legal-section ul {
+      margin: 8px 0 14px 22px;
+      display: grid;
+      gap: 8px;
+      font-size: 0.96rem;
+      color: var(--font-color);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--navy-deep);
+      color: #FFFFFF;
+      padding: 52px 0 32px;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .footer-brand {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+    }
+
+    .footer-desc {
+      font-size: 0.9rem;
+      color: #E2E8F0;
+      max-width: 350px;
+    }
+
+    .footer-col h4 {
+      color: #FFFFFF;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .footer-col a {
+      font-size: 0.9rem;
+      color: #E2E8F0;
+      text-decoration: none;
+    }
+
+    .footer-col a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      font-size: 0.8rem;
+      line-height: 1.65;
+      color: #E2E8F0;
+      display: grid;
+      gap: 8px;
+    }
+
+    @media (max-width: 1040px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hamburger {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-actions .btn {
+        display: none;
+      }
+
+      .legal-card {
+        padding: 26px 20px;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="utility-bar">
+    <div class="container">
+      Sublingual Liquid Drop Supplement &bull; 60 mL Bottle (30-Day Supply) &bull; 60-Day Money-Back Guarantee
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wordmark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Flash Burn
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html#what-is">What Is Flash Burn</a></li>
+          <li><a href="index.html#why-choose">Why Drops</a></li>
+          <li><a href="index.html#ingredients">Ingredients</a></li>
+          <li><a href="index.html#benefits">Benefits &amp; Safety</a></li>
+          <li><a href="index.html#how-to-use">How to Use</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html#pricing" class="btn btn-gold-sm">Order Flash Burn Today &rarr;</a>
+        <button type="button" class="hamburger" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          &#9776;
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="index.html#what-is" class="mobile-link">What Is Flash Burn</a></li>
+        <li><a href="index.html#why-choose" class="mobile-link">Why Drops</a></li>
+        <li><a href="index.html#ingredients" class="mobile-link">Ingredients</a></li>
+        <li><a href="index.html#benefits" class="mobile-link">Benefits &amp; Safety</a></li>
+        <li><a href="index.html#how-to-use" class="mobile-link">How to Use</a></li>
+        <li><a href="index.html#pricing" class="mobile-link">Pricing</a></li>
+        <li><a href="index.html#faq" class="mobile-link">FAQ</a></li>
+      </ul>
+      <a href="index.html#pricing" class="btn btn-gold-sm" style="width: 100%;">Order Flash Burn Today &rarr;</a>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow">Legal &amp; Privacy</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta-line">Effective Date: December 15, 2026 &middot; Flash Burn Liquid Drops Informational &amp; Promotional Page</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="legal-main">
+    <div class="container">
+      <article class="legal-card">
+        <div class="notice-box">
+          <strong>Overview:</strong> This Privacy Policy explains how information may be collected, used, and shared when you visit this website featuring <strong>Flash Burn</strong> liquid drops. When you select a package option and proceed to checkout on the merchant or vendor platform, payment processing, shipping, and 60-day refund requests are handled directly on that platform under its privacy policy and terms.
+        </div>
+
+        <section class="legal-section">
+          <h2>1. Information We Collect</h2>
+          <p>
+            You can browse product details, ingredient highlights, usage instructions, package options, and FAQs on this page without submitting personal contact information. Depending on how you interact with the website, data may be collected in the following ways:
+          </p>
+          <ul>
+            <li><strong>Technical &amp; Usage Information:</strong> Standard server logs and analytics tools may record browser type, device category, operating system, referring URL, approximate geographic region, sections viewed, and time spent on the page.</li>
+            <li><strong>Cookies &amp; Referral Identifiers:</strong> Browser cookies, pixels, or local storage may be used to support site functionality, measure page performance, and record referral attribution when you click a package or checkout link.</li>
+            <li><strong>Direct Inquiries:</strong> If you contact us directly via email or a contact form, we receive the contact details and message content you choose to provide.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>2. How Information Is Used</h2>
+          <p>
+            Information collected through this site is used for operational purposes, including:
+          </p>
+          <ul>
+            <li>Maintaining, securing, and improving page layout, load speed, and mobile responsiveness.</li>
+            <li>Reviewing aggregate visitor engagement and content clarity across sections.</li>
+            <li>Tracking outbound referral links so affiliate partners or merchants can credit eligible orders accurately.</li>
+            <li>Responding to questions or messages sent directly to the site operator.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>3. External Checkout &amp; Affiliate Links</h2>
+          <p>
+            This website serves as an informational and promotional presentation for Flash Burn and may contain affiliate links to external vendor or merchant checkout pages.
+          </p>
+          <p>
+            We do not process payments, store payment card details, fulfill physical 60 mL bottles, or administer 60-day refund requests directly on this page. Please review the checkout platform&rsquo;s Privacy Policy, shipping terms, and return instructions before completing an order.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>4. Cookies &amp; Browser Controls</h2>
+          <p>
+            Cookies and similar browser storage technologies may be used for basic site operation, performance measurement, and referral link attribution. Most browsers allow you to block, delete, or restrict cookies through browser settings. Disabling cookies may affect certain site features or referral tracking accuracy.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>5. Information Sharing</h2>
+          <p>
+            We do not sell personal contact lists as a data broker. Limited information may be shared when reasonably necessary with:
+          </p>
+          <ul>
+            <li>Hosting, security, and analytics providers that support website operations.</li>
+            <li>Affiliate or merchant platforms for referral tracking and commission reporting.</li>
+            <li>Legal, regulatory, or law enforcement authorities when required by law or needed to protect rights and safety.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>6. Data Retention &amp; Security</h2>
+          <p>
+            Technical logs and direct correspondence are retained only as long as reasonably necessary for website maintenance, aggregate analytics, legal obligations, or resolving inquiries. Reasonable administrative and technical safeguards are used, though no internet transmission or storage system can guarantee complete security.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>7. Your Privacy Choices &amp; Order Support</h2>
+          <p>
+            Depending on applicable privacy laws in your jurisdiction, you may have rights to request access to, correction of, or deletion of personal information you have submitted directly to us, or to manage cookie preferences.
+          </p>
+          <p>
+            For questions about an existing order, delivery status, or the 60-day money-back guarantee return procedure, please use the vendor or merchant support channel provided during checkout and in your order confirmation.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>8. Adults 18+ Only</h2>
+          <p>
+            Flash Burn and this website are intended for adults 18 years old and over. We do not knowingly collect personal information from anyone under 18.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>9. Updates to This Privacy Policy</h2>
+          <p>
+            We may update this Privacy Policy periodically to reflect changes in website practices, technology, or legal requirements. Updates will be posted on this page with a revised effective date.
+          </p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">Flash Burn</div>
+          <p class="footer-desc">
+            Sublingual liquid dietary supplement formulated to support metabolism, energy, appetite awareness, and healthy weight management alongside balanced daily habits.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>LEGAL</h4>
+          <ul>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-use.html">Terms of Use</a></li>
+            <li><a href="disclaimer.html">Important Disclaimer</a></li>
+            <li><a href="index.html#guarantee">60-Day Guarantee</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>SECTIONS</h4>
+          <ul>
+            <li><a href="index.html">Back to Landing Page</a></li>
+            <li><a href="index.html#ingredients">Key Ingredients</a></li>
+            <li><a href="index.html#how-to-use">How to Use</a></li>
+            <li><a href="index.html#pricing">Pricing &amp; Packages</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          <strong>Important disclaimer:</strong> These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Consult your healthcare provider before use, especially if you are pregnant, nursing, taking medication, or managing a medical condition.
+        </p>
+        <p>
+          &copy; <span id="year">2026</span> Flash Burn Informational Page. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('open');
+        mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      mobileLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.remove('open');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    const yearEl = document.getElementById('year');
+    if (yearEl) {
+      yearEl.textContent = String(new Date().getFullYear());
+    }
+  </script>
+</body>
+</html>
